@@ -1,0 +1,19 @@
+*{
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+ }
+ 
+ #Lista-Ordenada-da-Marvel{
+    font: size 18px; 
+    color: white;
+    background:rebeccapurple ;
+ }
+ 
+ #Lista-Não-Ordenada-da-DC{
+    font-style:italic;
+    font-size: 20px;
+    background: pink;
+    color: white;
+ }
+    #Lista-Não-Ordenada-da-DC li::marker {
+       color: blueviolet;
+    }
